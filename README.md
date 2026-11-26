@@ -26,8 +26,11 @@ chrome.exe --remote-debugging-port=9222 --user-data-dir="C:\Your\Custom\Localhos
 
 🛠️ Configuration
 Before running, open video.py or shorts.py and update:
+
 Lines 11 & 12: Change the comment text to your desired messages.
+
 Line 19: Replace the placeholder URL with your target YouTube Video/Shorts URL.
+
 Comment Limit: Press Ctrl + F, search for 50, and replace it with the number of comments you want per account.
 
 python video.py   # For standard YouTube videos
